@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to revoke token approvals after closing a DeFi loan to zero</title>
+<meta name="description" content="After closing a DeFi loan, confirm debt is zero and collateral is out, then revoke each ERC-20 allowance to the lending pool and verify it reads zero.">
+<link rel="canonical" href="https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f1ebdf">
+<meta name="author" content="Web3 Hub Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Web3 Hub">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How do you revoke DeFi loan approvals after clearing debt dust?">
+<meta property="og:description" content="After closing a DeFi loan, confirm debt is zero and collateral is out, then revoke each ERC-20 allowance to the lending pool and verify it reads zero.">
+<meta property="og:url" content="https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/">
+<meta property="og:image" content="https://ethereumnews.github.io/assets/covers/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How do you revoke DeFi loan approvals after clearing debt dust?"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How do you revoke DeFi loan approvals after clearing debt dust?">
+<meta name="twitter:description" content="After closing a DeFi loan, confirm debt is zero and collateral is out, then revoke each ERC-20 allowance to the lending pool and verify it reads zero.">
+<meta property="article:published_time" content="2026-11-30T03:47:09+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s08adc26e96.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Web3 Hub" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/#article",
+      "headline": "How do you revoke DeFi loan approvals after clearing debt dust?",
+      "isAccessibleForFree": true,
+      "description": "After closing a DeFi loan, confirm debt is zero and collateral is out, then revoke each ERC-20 allowance to the lending pool and verify it reads zero.",
+      "datePublished": "2026-11-30T03:47:09+00:00",
+      "dateModified": "2026-11-30T03:47:09+00:00",
+      "url": "https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/",
+      "mainEntityOfPage": {
+        "@id": "https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "wordCount": 433,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ethereumnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How do you revoke DeFi loan approvals after clearing debt dust?",
+          "item": "https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ethereumnews.github.io/#org",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://ethereumnews.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ethereumnews.github.io/#website",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Web3 Hub reports crypto news: Bitcoin and Ethereum, exchanges, DeFi protocols, stablecoins, regulation, security incidents and network upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/#webpage",
+      "url": "https://ethereumnews.github.io/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust/",
+      "name": "How to revoke token approvals after closing a DeFi loan to zero",
+      "isPartOf": {
+        "@id": "https://ethereumnews.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="se7c10fa" href="#main">Skip to the article</a>
+<header class="sb325bfd">
+  <div class="sbfb202c">
+    <div class="s08eb3de">
+      <a class="s125218c" href="/">Web3 Hub</a>
+      <p class="s8e2e6f6">Markets, protocols and policy, reported</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="sbfb202c sd223459">
+  <header class="sf7cd888">
+    <h1 class="saf38437">How do you revoke DeFi loan approvals after clearing debt dust?</h1>
+<p class="sb43b948">After closing a DeFi loan, confirm debt is zero and collateral is out, then revoke each ERC-20 allowance to the lending pool and verify it reads zero.</p>    <p class="s224f724 sa210ee0"><span class="s267f735">By Web3 Hub Newsroom</span><time datetime="2026-11-30T03:47:09+00:00">Nov 30, 2026 · 03:47 UTC</time><span class="s5286a42">3 min read</span></p>
+  </header>
+  <figure class="s6fb9bc2">
+    <img width="1200" height="630" fetchpriority="high" class="s93efac2" src="/assets/covers/how-do-you-revoke-defi-loan-approvals-after-clearing-debt-dust.jpg" alt="How do you revoke DeFi loan approvals after clearing debt dust?">
+  </figure>
+  <div class="s55ebc20"><p>To leave no spendable allowance behind after a DeFi loan, confirm the debt is zero and collateral is withdrawn, then set each ERC-20 allowance to the lending pool to zero. On Ethereum, <a href="https://sparklend.org" rel="noopener">SparkLend</a> is a concrete example: its pool pulls tokens when users supply or repay, using the <a href="https://eips.ethereum.org/EIPS/eip-20" rel="nofollow noopener">ERC-20 transferFrom mechanism</a>. The <a href="https://revoke.cash/learn/approvals/how-to-revoke-token-approvals" rel="nofollow noopener">Revoke.cash instructions</a> explain how to find and revoke approvals; repayment itself does not remove one.</p>
+<p>Have the same wallet you used for the loan and ETH for gas. Each revoke is an onchain transaction, so the allowance changes only after that transaction is submitted.</p>
+<h2>How do you revoke approvals after closing the loan?</h2>
+<ol>
+<li><strong>Confirm the loan is fully closed.</strong> Check that variable debt reads exactly zero and that the collateral is withdrawn. A typed repayment amount can leave a small debt balance because interest accrues between the quoted amount and the transaction. Clear that remainder before revoking: otherwise you may need to approve the repayment token again to pay it.</li>
+<li><strong>Open an approval checker on the same network.</strong> Use Revoke.cash or the Etherscan Token Approval Checker, and enter the address of the wallet that held the loan. The list should show token approvals associated with that address.</li>
+<li><strong>Find allowances to the lending pool.</strong> Look for the underlying ERC-20 tokens you approved, such as DAI or wstETH, and check that the spender is the pool contract. For a SparkLend position, this is the pool allowance relevant to supplying or repaying those assets.</li>
+<li><strong>Revoke each relevant allowance.</strong> Submit the revoke action for each token and sign the transactions with the same wallet. A zero allowance removes the pool’s remaining permission to pull that token. EIP-2612 permits can also set an allowance by signature; check the resulting allowance in the approval list rather than assuming a permit expired when the loan ended.</li>
+<li><strong>Reload the approvals list.</strong> The task is done when each allowance to the pool shows zero or disappears. Then keep the transaction confirmations with your loan records so you can verify the changes later.</li>
+</ol>
+<h2>What should you consider after revoking?</h2>
+<h3>How can I tell if an old approval was used to drain my wallet?</h3>
+<p>Review the token’s transfer history and the wallet’s transactions for transfers you did not initiate. Compare the recipient and timing with the spender address and transaction records; an approval alone shows permission, not whether tokens were moved.</p>
+<h3>Should I keep a separate wallet just for DeFi?</h3>
+<p>A separate wallet can limit which assets are exposed to approvals from DeFi activity. Keep only the tokens needed for a position there, and review its allowances whenever you close one.</p></div>
+  <aside class="s4bac11b">
+    <h2 class="s3925b2a">Related</h2>
+    <ul class="s97920cd">
+      <li><a href="/binance-wins-in-principle-approval-for-bhutan-operations/">Binance wins in-principle approval for Bhutan operations</a></li>
+      <li><a href="/what-is-a-token-unlock-event-why-prices-can-fall/">What Is a Token Unlock Event? Why Prices Can Fall</a></li>
+      <li><a href="/does-a-wallets-network-name-decide-where-a-transaction-goes/">Does a wallet’s network name decide where a transaction goes?</a></li>
+      <li><a href="/binance-wins-preliminary-approval-for-bhutan-asia-hub/">Binance wins preliminary approval for Bhutan Asia hub</a></li>
+    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s276c52c">
+  <div class="sbfb202c">
+    <div class="s578d5e8">
+      <p class="sf1e1d6c">Web3 Hub</p>
+      <nav class="s0c0a4b4" aria-label="Site">
+        <ul>
+<li><a href="/">Front page</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/archive/">Archive</a></li><li><a href="/about/">Masthead</a></li><li><a href="/how-we-report/">How we report</a></li>        </ul>
+      </nav>
+      <p class="se8f420b">Published for information only; not financial advice.</p>
+      <p class="s69eb6f2">© 2026 Web3 Hub</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
