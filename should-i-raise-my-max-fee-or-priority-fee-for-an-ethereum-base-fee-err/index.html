@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Max fee vs priority fee for Ethereum base fee errors</title>
+<meta name="description" content="For Ethereum base fee errors, raise maxFeePerGas to meet the block’s base fee; raise maxPriorityFeePerGas only when an eligible transaction needs a larger tip.">
+<link rel="canonical" href="https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f1ebdf">
+<meta name="author" content="Web3 Hub Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Web3 Hub">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Should I raise my max fee or priority fee for an Ethereum base fee error?">
+<meta property="og:description" content="For Ethereum base fee errors, raise maxFeePerGas to meet the block’s base fee; raise maxPriorityFeePerGas only when an eligible transaction needs a larger tip.">
+<meta property="og:url" content="https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/">
+<meta property="og:image" content="https://ethereumnews.github.io/assets/covers/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Should I raise my max fee or priority fee for an Ethereum base fee error?"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Should I raise my max fee or priority fee for an Ethereum base fee error?">
+<meta name="twitter:description" content="For Ethereum base fee errors, raise maxFeePerGas to meet the block’s base fee; raise maxPriorityFeePerGas only when an eligible transaction needs a larger tip.">
+<meta property="article:published_time" content="2026-12-10T13:25:11+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s08adc26e96.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Web3 Hub" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/#article",
+      "headline": "Should I raise my max fee or priority fee for an Ethereum base fee error?",
+      "isAccessibleForFree": true,
+      "description": "For Ethereum base fee errors, raise maxFeePerGas to meet the block’s base fee; raise maxPriorityFeePerGas only when an eligible transaction needs a larger tip.",
+      "datePublished": "2026-12-10T13:25:11+00:00",
+      "dateModified": "2026-12-10T13:25:11+00:00",
+      "url": "https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/",
+      "mainEntityOfPage": {
+        "@id": "https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "wordCount": 438,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ethereumnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Should I raise my max fee or priority fee for an Ethereum base fee error?",
+          "item": "https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ethereumnews.github.io/#org",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://ethereumnews.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ethereumnews.github.io/#website",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Web3 Hub reports crypto news: Bitcoin and Ethereum, exchanges, DeFi protocols, stablecoins, regulation, security incidents and network upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/#webpage",
+      "url": "https://ethereumnews.github.io/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err/",
+      "name": "Max fee vs priority fee for Ethereum base fee errors",
+      "isPartOf": {
+        "@id": "https://ethereumnews.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="se7c10fa" href="#main">Skip to the article</a>
+<header class="sb325bfd">
+  <div class="sbfb202c">
+    <div class="s08eb3de">
+      <a class="s125218c" href="/">Web3 Hub</a>
+      <p class="s8e2e6f6">Markets, protocols and policy, reported</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="sbfb202c sd223459">
+  <header class="sf7cd888">
+    <h1 class="saf38437">Should I raise my max fee or priority fee for an Ethereum base fee error?</h1>
+<p class="sb43b948">For Ethereum base fee errors, raise maxFeePerGas to meet the block’s base fee; raise maxPriorityFeePerGas only when an eligible transaction needs a larger tip.</p>    <p class="s224f724 sa210ee0"><span class="s267f735">By Web3 Hub Newsroom</span><time datetime="2026-12-10T13:25:11+00:00">Dec 10, 2026 · 13:25 UTC</time><span class="s5286a42">3 min read</span></p>
+  </header>
+  <figure class="s6fb9bc2">
+    <img width="1200" height="630" fetchpriority="high" class="s93efac2" src="/assets/covers/should-i-raise-my-max-fee-or-priority-fee-for-an-ethereum-base-fee-err.jpg" alt="Should I raise my max fee or priority fee for an Ethereum base fee error?">
+  </figure>
+  <div class="s55ebc20"><p>Raise <code>maxFeePerGas</code> when an Ethereum transaction is rejected because its fee cap is below the target block’s base fee; raise <code>maxPriorityFeePerGas</code> when the transaction already qualifies but needs a stronger inclusion incentive. Under EIP-1559, the total cap must cover the base fee before any tip can be paid.</p>
+<p>For a type-2 transaction, the 0x02 prefix identifies the EIP-1559 format. The transaction is valid for inclusion only when <code>maxFeePerGas</code> is at least the inclusion block’s base fee, and <code>maxPriorityFeePerGas</code> cannot exceed the total fee cap. The [EIP-1559 fee rules](https://eips.ethereum.org/EIPS/eip-1559) set these constraints.</p>
+<p>Flashbots bundle simulations can help when a fee change affects a private transaction’s expected inclusion. At <a href="https://flashbots.app" rel="noopener">flashbots.app</a>, you can simulate a bundle against a target block before submitting it, so the revised fee settings are tested against that block’s conditions.</p>
+<h2>Base-fee eligibility and tip headroom</h2>
+<p><code>maxFeePerGas</code> sets the highest total price per gas you are willing to pay; <code>maxPriorityFeePerGas</code> sets the tip cap within that total. For valid caps, the effective tip is the lower of the priority-fee cap and <code>maxFeePerGas</code> minus the base fee. The effective price is the base fee plus that effective tip, in gwei per gas.</p>
+<p>At a target base fee of 30 gwei, a 29 gwei max fee fails eligibility, regardless of the priority fee. A 35 gwei max fee with a 2 gwei priority fee allows an effective price of 32 gwei: 30 gwei base fee plus a 2 gwei tip.</p>
+<p>A cap equal to the base fee leaves no room for a tip. Even with a positive priority-fee setting, the effective tip is zero because the total cap has no headroom above the base fee.</p>
+<h2>Which fee to raise</h2>
+<p>Raise the max fee when it is below the target block’s base fee. Recompute the requirement for the block you are targeting: the base fee can change between blocks, so a cap that qualifies now may not qualify for a later block. Keep enough headroom to cover the base fee and the tip you intend to offer, while staying within your spending ceiling.</p>
+<p>Raise the priority fee when the max fee already covers the target base fee and the effective tip is too small for your inclusion goal. A higher priority-fee cap matters only to the extent that the max fee leaves room for it; increasing the tip cap alone cannot fix a max fee below base fee.</p>
+<p>After changing either field, re-sign the transaction because the signed fee values have changed. For a Flashbots bundle, simulate the updated bundle again against its target block; a fee edit can change whether the bundle is eligible and what each transaction pays.</p></div>
+  <aside class="s4bac11b">
+    <h2 class="s3925b2a">Related</h2>
+    <ul class="s97920cd">
+      <li><a href="/metamask-vs-usdt0-for-a-usdt-bridge-which-route-fits/">MetaMask vs USDT0 for a USDT bridge: which route fits?</a></li>
+      <li><a href="/sec-proposal-would-let-brokers-custody-customers-crypto/">SEC proposal would let brokers custody customers’ crypto</a></li>
+      <li><a href="/portal-bridge-move-tokens-from-ethereum-to-bnb-chain/">Portal Bridge: Move tokens from Ethereum to BNB Chain</a></li>
+      <li><a href="/what-happens-to-a-bridge-transfer-during-a-blockchain-reorganization/">What happens to a bridge transfer during a blockchain reorganization?</a></li>
+    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s276c52c">
+  <div class="sbfb202c">
+    <div class="s578d5e8">
+      <p class="sf1e1d6c">Web3 Hub</p>
+      <nav class="s0c0a4b4" aria-label="Site">
+        <ul>
+<li><a href="/">Front page</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/archive/">Archive</a></li><li><a href="/about/">Masthead</a></li><li><a href="/how-we-report/">How we report</a></li>        </ul>
+      </nav>
+      <p class="se8f420b">Published for information only; not financial advice.</p>
+      <p class="s69eb6f2">© 2026 Web3 Hub</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
