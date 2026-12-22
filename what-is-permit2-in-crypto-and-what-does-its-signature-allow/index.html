@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is Permit2 in Crypto? How Its Signature Works</title>
+<meta name="description" content="What is Permit2 in crypto? Learn how token approval and a wallet signature authorize a later transfer, and when that transfer uses network gas.">
+<link rel="canonical" href="https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f1ebdf">
+<meta name="author" content="Web3 Hub Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Web3 Hub">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="What Is Permit2 in Crypto, and What Does Its Signature Allow?">
+<meta property="og:description" content="What is Permit2 in crypto? Learn how token approval and a wallet signature authorize a later transfer, and when that transfer uses network gas.">
+<meta property="og:url" content="https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/">
+<meta property="og:image" content="https://ethereumnews.github.io/assets/covers/what-is-permit2-in-crypto-and-what-does-its-signature-allow-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What Is Permit2 in Crypto, and What Does Its Signature Allow?"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is Permit2 in Crypto, and What Does Its Signature Allow?">
+<meta name="twitter:description" content="What is Permit2 in crypto? Learn how token approval and a wallet signature authorize a later transfer, and when that transfer uses network gas.">
+<meta property="article:published_time" content="2026-12-22T19:04:38+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s08adc26e96.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Web3 Hub" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/#article",
+      "headline": "What Is Permit2 in Crypto, and What Does Its Signature Allow?",
+      "isAccessibleForFree": true,
+      "description": "What is Permit2 in crypto? Learn how token approval and a wallet signature authorize a later transfer, and when that transfer uses network gas.",
+      "datePublished": "2026-12-22T19:04:38+00:00",
+      "dateModified": "2026-12-22T19:04:38+00:00",
+      "url": "https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/",
+      "mainEntityOfPage": {
+        "@id": "https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "wordCount": 382,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/what-is-permit2-in-crypto-and-what-does-its-signature-allow-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/what-is-permit2-in-crypto-and-what-does-its-signature-allow-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/what-is-permit2-in-crypto-and-what-does-its-signature-allow-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ethereumnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What Is Permit2 in Crypto, and What Does Its Signature Allow?",
+          "item": "https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ethereumnews.github.io/#org",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://ethereumnews.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ethereumnews.github.io/#website",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Web3 Hub reports crypto news: Bitcoin and Ethereum, exchanges, DeFi protocols, stablecoins, regulation, security incidents and network upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/#webpage",
+      "url": "https://ethereumnews.github.io/what-is-permit2-in-crypto-and-what-does-its-signature-allow/",
+      "name": "What Is Permit2 in Crypto? How Its Signature Works",
+      "isPartOf": {
+        "@id": "https://ethereumnews.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="se7c10fa" href="#main">Skip to the article</a>
+<header class="sb325bfd">
+  <div class="sbfb202c">
+    <div class="s08eb3de">
+      <a class="s125218c" href="/">Web3 Hub</a>
+      <p class="s8e2e6f6">Markets, protocols and policy, reported</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="sbfb202c sd223459">
+  <header class="sf7cd888">
+    <h1 class="saf38437">What Is Permit2 in Crypto, and What Does Its Signature Allow?</h1>
+<p class="sb43b948">What is Permit2 in crypto? Learn how token approval and a wallet signature authorize a later transfer, and when that transfer uses network gas.</p>    <p class="s224f724 sa210ee0"><span class="s267f735">By Web3 Hub Newsroom</span><time datetime="2026-12-22T19:04:38+00:00">Dec 22, 2026 · 19:04 UTC</time><span class="s5286a42">2 min read</span></p>
+  </header>
+  <figure class="s6fb9bc2">
+    <img width="1200" height="630" fetchpriority="high" class="s93efac2" src="/assets/covers/what-is-permit2-in-crypto-and-what-does-its-signature-allow.jpg" alt="What Is Permit2 in Crypto, and What Does Its Signature Allow?">
+  </figure>
+  <div class="s55ebc20"><p>Permit2 in crypto lets a wallet authorize token spending with signed permission data, which an app can later submit with an on-chain action. The token contract must first approve Permit2 to spend the token; the signature then sets permission details such as the token, amount and expiry.</p>
+<p>Two steps are easy to confuse: approving Permit2 is an on-chain token allowance, while signing a Permit2 permission is a wallet signature. The signature itself does not move tokens; a later on-chain transaction uses it to request a transfer, and that transaction can incur network gas.</p>
+<p>For a swap, the common slip is treating the signature as the completed trade. With <a href="https://ethereumnews.github.io/why-does-matcha-swap-ask-for-a-permit2-signature-check-what-you-sign/">Matcha swap Permit2 signatures</a>, understanding which step approves spending and which step submits the swap helps you recognize what the wallet is asking you to authorize.</p>
+<h2>How Permit2 authorizes a swap</h2>
+<p>Permit2 checks the token allowance and signed permission when an app submits them with an on-chain action. The input is an allowance for Permit2 plus permission data; if the checks and transaction succeed, the authorized token transfer executes.</p>
+<p>Imagine swapping token A for token B through Matcha swap. Your wallet may first send an on-chain approval allowing Permit2 to spend token A, then ask you to sign permission for a specific amount; a later swap transaction submits that permission and requests the transfer.</p>
+<p>The transfer happens only when that later transaction succeeds. The signature records permission, while the transaction that uses it is what moves the tokens and can cost network gas.</p>
+<p>Permit2 also distinguishes otherwise identical orders when it computes their hashes. For an order that requests a taker-token amount, Permit2 reverts if it cannot fill the full requested amount, so the requested amount must be available for the order to complete.</p>
+<h2>What to look for in a Permit2 prompt</h2>
+<p>A Permit2 prompt describes spending permission, not a completed swap. Read the token, permitted amount and expiry shown by the wallet before signing, then expect a separate on-chain action to use that permission.</p>
+<p>For routine token swaps, this shared permission method lets apps work through Permit2 after the token has granted it an allowance. The practical decision is whether the permission matches the token and amount you intend to spend; the transfer follows only when an on-chain transaction submits it successfully.</p></div>
+  <aside class="s4bac11b">
+    <h2 class="s3925b2a">Related</h2>
+    <ul class="s97920cd">
+      <li><a href="/coinbase-launches-pok-mon-card-packs-through-coinbase-collect/">Coinbase launches Pokémon card packs through Coinbase Collect</a></li>
+      <li><a href="/ukraine-converts-seized-usdt-into-7-2-million-through-whitebit/">Ukraine converts seized USDT into €7.2 million through WhiteBIT</a></li>
+      <li><a href="/eu-transaction-bans-cut-off-crypto-platforms-tied-to-russia/">EU transaction bans cut off crypto platforms tied to Russia</a></li>
+      <li><a href="/qivalis-starts-phased-ethereum-rollout-of-euro-token-eurqi/">Qivalis starts phased Ethereum rollout of euro token EURqi</a></li>
+    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s276c52c">
+  <div class="sbfb202c">
+    <div class="s578d5e8">
+      <p class="sf1e1d6c">Web3 Hub</p>
+      <nav class="s0c0a4b4" aria-label="Site">
+        <ul>
+<li><a href="/">Front page</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/archive/">Archive</a></li><li><a href="/about/">Masthead</a></li><li><a href="/how-we-report/">How we report</a></li>        </ul>
+      </nav>
+      <p class="se8f420b">Published for information only; not financial advice.</p>
+      <p class="s69eb6f2">© 2026 Web3 Hub</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
