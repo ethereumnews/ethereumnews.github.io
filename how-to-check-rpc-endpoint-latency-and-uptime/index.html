@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Check RPC Endpoint Latency and Uptime | Web3 Hub</title>
+<meta name="description" content="Check RPC endpoint latency and uptime with repeated requests, response-time logs, and block-number comparisons across the same network.">
+<link rel="canonical" href="https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f1ebdf">
+<meta name="author" content="Web3 Hub Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Web3 Hub">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to Check RPC Endpoint Latency and Uptime">
+<meta property="og:description" content="Check RPC endpoint latency and uptime with repeated requests, response-time logs, and block-number comparisons across the same network.">
+<meta property="og:url" content="https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/">
+<meta property="og:image" content="https://ethereumnews.github.io/assets/covers/how-to-check-rpc-endpoint-latency-and-uptime-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Check RPC Endpoint Latency and Uptime"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Check RPC Endpoint Latency and Uptime">
+<meta name="twitter:description" content="Check RPC endpoint latency and uptime with repeated requests, response-time logs, and block-number comparisons across the same network.">
+<meta property="article:published_time" content="2027-01-01T07:12:25+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s08adc26e96.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Web3 Hub" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/#article",
+      "headline": "How to Check RPC Endpoint Latency and Uptime",
+      "isAccessibleForFree": true,
+      "description": "Check RPC endpoint latency and uptime with repeated requests, response-time logs, and block-number comparisons across the same network.",
+      "datePublished": "2027-01-01T07:12:25+00:00",
+      "dateModified": "2027-01-01T07:12:25+00:00",
+      "url": "https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/",
+      "mainEntityOfPage": {
+        "@id": "https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "wordCount": 386,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/how-to-check-rpc-endpoint-latency-and-uptime-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/how-to-check-rpc-endpoint-latency-and-uptime-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ethereumnews.github.io/assets/covers/how-to-check-rpc-endpoint-latency-and-uptime-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ethereumnews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Check RPC Endpoint Latency and Uptime",
+          "item": "https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ethereumnews.github.io/#org",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ethereumnews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://ethereumnews.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ethereumnews.github.io/#website",
+      "name": "Web3 Hub",
+      "url": "https://ethereumnews.github.io/",
+      "publisher": {
+        "@id": "https://ethereumnews.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Web3 Hub reports crypto news: Bitcoin and Ethereum, exchanges, DeFi protocols, stablecoins, regulation, security incidents and network upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/#webpage",
+      "url": "https://ethereumnews.github.io/how-to-check-rpc-endpoint-latency-and-uptime/",
+      "name": "How to Check RPC Endpoint Latency and Uptime | Web3 Hub",
+      "isPartOf": {
+        "@id": "https://ethereumnews.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="se7c10fa" href="#main">Skip to the article</a>
+<header class="sb325bfd">
+  <div class="sbfb202c">
+    <div class="s08eb3de">
+      <a class="s125218c" href="/">Web3 Hub</a>
+      <p class="s8e2e6f6">Markets, protocols and policy, reported</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="sbfb202c sd223459">
+  <header class="sf7cd888">
+    <h1 class="saf38437">How to Check RPC Endpoint Latency and Uptime</h1>
+<p class="sb43b948">Check RPC endpoint latency and uptime with repeated requests, response-time logs, and block-number comparisons across the same network.</p>    <p class="s224f724 sa210ee0"><span class="s267f735">By Web3 Hub Newsroom</span><time datetime="2027-01-01T07:12:25+00:00">Jan 1, 2027 · 07:12 UTC</time><span class="s5286a42">2 min read</span></p>
+  </header>
+  <figure class="s6fb9bc2">
+    <img width="1200" height="630" fetchpriority="high" class="s93efac2" src="/assets/covers/how-to-check-rpc-endpoint-latency-and-uptime.jpg" alt="How to Check RPC Endpoint Latency and Uptime">
+  </figure>
+  <div class="s55ebc20"><p>Send repeated JSON-RPC requests to each RPC endpoint and record response times, errors, and missed checks to measure latency and uptime. Latency is how long a request takes; uptime is whether requests keep succeeding over time.</p>
+<p>Start with endpoints for the same EVM network and a lightweight method. Chainlist can help you find candidate endpoints, but first confirm each endpoint’s <code>eth_chainId</code> matches the chain you intend to test; EIP-3085 requires rejecting an endpoint when its chain ID differs from the requested one. For a separate set of checks on <a href="https://ethereumnews.github.io/how-to-choose-a-reliable-rpc-provider-for-your-workload/">reliable RPC provider checks</a>, Chainlist is only the starting point: you still need to compare how the endpoints respond.</p>
+<p>Use the same <code>eth_blockNumber</code> request for every candidate. The method returns the endpoint’s most recent block number, and keeping the request consistent makes response times easier to compare.</p>
+<h2>How do you record latency and uptime?</h2>
+<p>Time each request from the moment it starts until a response arrives. Repeat the request at regular intervals and log the timestamp, endpoint, elapsed time, successful response, error, or timeout.</p>
+<p>For example, suppose you send the same request to two endpoints every minute for an hour. Endpoint A answers most checks quickly but misses several; Endpoint B takes longer but answers each one. The log shows both responsiveness and the share of checks that succeeded, so a fast response does not get mistaken for reliable uptime.</p>
+<p>Keep the interval and request the same across endpoints, and compare them under similar conditions. A response-time record and success rate give you a practical comparison; a brief test describes only the period you observed.</p>
+<h2>How do you tell whether an endpoint is behind?</h2>
+<p>Compare the returned block numbers from endpoints on the same chain at roughly the same moment. A lower number can indicate that an endpoint is reachable but returning older chain data, so availability and freshness need separate checks.</p>
+<p>For instance, if two endpoints answer successfully and one reports a lower block number, both count as reachable for that check, but their data is not equally current. Repeat the comparison because block numbers advance as the chain produces blocks.</p>
+<p>You can also call <code>eth_syncing</code> to inspect sync progress. It returns sync details when the node is syncing and <code>false</code> when it is not; then compare the endpoint’s <code>eth_chainId</code> again if you change networks.</p></div>
+  <aside class="s4bac11b">
+    <h2 class="s3925b2a">Related</h2>
+    <ul class="s97920cd">
+      <li><a href="/judge-stays-cftc-approvals-for-stock-perpetuals-at-three-exchanges/">Judge stays CFTC approvals for stock perpetuals at three exchanges</a></li>
+      <li><a href="/vietnam-licenses-scex-as-first-crypto-trading-platform/">Vietnam licenses SCEX as first crypto trading platform</a></li>
+      <li><a href="/chinas-ndrc-proposes-classifying-mining-machines-as-crypto-mining/">China’s NDRC proposes classifying mining machines as crypto mining</a></li>
+      <li><a href="/binance-wallet-sets-aside-1-million-for-bridge-attack-claims/">Binance Wallet sets aside $1 million for bridge attack claims</a></li>
+    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s276c52c">
+  <div class="sbfb202c">
+    <div class="s578d5e8">
+      <p class="sf1e1d6c">Web3 Hub</p>
+      <nav class="s0c0a4b4" aria-label="Site">
+        <ul>
+<li><a href="/">Front page</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/archive/">Archive</a></li><li><a href="/about/">Masthead</a></li><li><a href="/how-we-report/">How we report</a></li>        </ul>
+      </nav>
+      <p class="se8f420b">Published for information only; not financial advice.</p>
+      <p class="s69eb6f2">© 2027 Web3 Hub</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
